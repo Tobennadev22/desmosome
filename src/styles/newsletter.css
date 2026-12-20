@@ -1,0 +1,100 @@
+/* Newsletter form, social links and legal text */
+.newsletter {
+  margin-top: 20px;
+}
+.newsletter label {
+  font: 700 12px var(--section);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--fg);
+  margin-bottom: 8px;
+  display: block;
+}
+.newsletter-row {
+  flex-wrap: wrap;
+  gap: 8px;
+  display: flex;
+}
+.newsletter input {
+  border: 1px solid var(--rule);
+  background: var(--bg);
+  min-width: 0;
+  color: var(--fg);
+  font: 14px var(--body);
+  flex: 150px;
+  padding: 9px 10px;
+}
+.newsletter button {
+  background: var(--gold);
+  color: var(--on-gold);
+  font: 700 12px var(--section);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  border: 0;
+  padding: 9px 14px;
+}
+.newsletter button:hover {
+  background: var(--gold-dark);
+  color: #fff;
+}
+.newsletter-note {
+  color: var(--muted);
+  margin: 6px 0 0;
+  font-size: 12px;
+}
+.foot-social-block {
+  border-top: 1px solid var(--rule);
+  margin-top: 32px;
+  padding-top: 20px;
+}
+.foot-social-block h4 {
+  margin-bottom: 14px;
+}
+.foot-social {
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+.foot-social li {
+  padding: 0;
+}
+.foot-social a {
+  border: 1px solid var(--rule);
+  width: 38px;
+  height: 38px;
+  color: var(--fg);
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  text-decoration: none;
+  transition:
+    border-color 0.25s,
+    background-color 0.25s,
+    color 0.25s,
+    transform 0.25s;
+  display: inline-flex;
+}
+.foot-social a:hover {
+  border-color: var(--gold);
+  background: var(--soft);
+  color: var(--fg);
+  transform: translateY(-2px);
+}
+.foot-social svg {
+  color: var(--gold);
+  flex: none;
+  width: 18px;
+  height: 18px;
+}
+.legal-block {
+  max-width: 760px;
+  margin-bottom: 28px;
+}
+.legal-block h2 {
+  margin-bottom: 8px;
+}

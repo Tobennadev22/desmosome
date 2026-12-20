@@ -1,0 +1,138 @@
+/* Scroll progress, page transition, reveal and hover effects */
+.scroll-progress {
+  background: linear-gradient(90deg, var(--gold-dark), var(--gold), var(--gold-pale));
+  height: 2px;
+  transform: scaleX(var(--scroll-progress, 0));
+  transform-origin: 0;
+  z-index: 60;
+  pointer-events: none;
+  position: fixed;
+  inset: 0 0 auto;
+}
+.page {
+  animation: 0.55s cubic-bezier(0.22, 1, 0.36, 1) both page-in;
+}
+@keyframes page-in {
+  0% {
+    transform: translateY(8px);
+  }
+  to {
+    transform: none;
+  }
+}
+.reveal {
+  transition:
+    opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: var(--reveal-delay, 0s);
+}
+.reveal:not(.is-in) {
+  opacity: 0;
+  transform: translateY(14px);
+}
+nav.primary a {
+  transition: color 0.25s;
+}
+.btn,
+nav.primary a.cta,
+.newsletter button {
+  transition:
+    transform 0.25s,
+    background-color 0.25s,
+    border-color 0.25s,
+    color 0.25s,
+    box-shadow 0.25s;
+}
+.btn:hover,
+nav.primary a.cta:hover,
+.newsletter button:hover {
+  transform: translateY(-2px);
+}
+.btn:active,
+nav.primary a.cta:active,
+.newsletter button:active {
+  transform: translateY(0);
+}
+.tile,
+.card,
+.serve,
+.principle,
+.team-card,
+.repo-card,
+.stat,
+.node,
+.contact-card,
+.portal,
+.prac > div {
+  transition:
+    transform 0.3s,
+    border-color 0.3s,
+    background-color 0.3s,
+    box-shadow 0.3s;
+}
+.tile:hover,
+.card:hover,
+.serve:hover,
+.principle:hover,
+.team-card:hover,
+.repo-card:hover,
+.stat:hover,
+.node:hover,
+.contact-card:hover,
+.portal:hover,
+.prac > div:hover {
+  border-color: color-mix(in srgb, var(--gold) 60%, var(--rule));
+  transform: translateY(-3px);
+}
+.tile:hover,
+.card:hover,
+.serve:hover,
+.team-card:hover,
+.repo-card:hover,
+.portal:hover {
+  box-shadow: 0 12px 28px #00000038;
+}
+.lk,
+.lk2,
+.card a.go,
+.contact-card a.mail {
+  transition:
+    opacity 0.25s,
+    color 0.25s,
+    border-color 0.25s;
+}
+.lk:hover,
+.lk2:hover,
+.card a.go:hover {
+  opacity: 0.72;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .page {
+    animation: none;
+  }
+  .reveal,
+  .reveal:not(.is-in) {
+    opacity: 1;
+    transition: none;
+    transform: none;
+  }
+  .btn:hover,
+  nav.primary a.cta:hover,
+  .newsletter button:hover,
+  .tile:hover,
+  .card:hover,
+  .serve:hover,
+  .principle:hover,
+  .team-card:hover,
+  .repo-card:hover,
+  .stat:hover,
+  .node:hover,
+  .contact-card:hover,
+  .portal:hover,
+  .prac > div:hover {
+    transform: none;
+  }
+}
